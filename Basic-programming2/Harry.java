@@ -4,11 +4,11 @@ class Harry
 	public static void main (String agrs[])
 	{
 		Scanner input=new Scanner(System.in);
-		System.out.println("Enter the birthyear:");
-		int birthyear=input.nextInt();
-		System.out.println("Enter the currentyear:");
-		int birthyear=input.nextInt();
-int Year=currentyear-birthyear;
-System.out.println("your age is:"+year);
+		System.out.println("Enter the birthYear:");
+		int birthYear=input.nextInt();
+		System.out.println("Enter the currentYear:");
+		int currentYear=input.nextInt();
+int age=currentYear-birthYear;
+System.out.println("Harry age is:"+age);
 	}
 }

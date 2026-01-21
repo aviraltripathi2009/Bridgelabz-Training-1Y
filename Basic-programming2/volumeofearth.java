@@ -5,8 +5,8 @@ class volumeofearth
 	{
 		Scanner input=new Scanner(System.in);
 		System.out.println("Enter radius:");
-		double r=n;
-		double v=(4/3)*3.14*r*r*r;
-		System.out.println("volumeofearth:"+volume);
+		double radius=input.nextInt();
+		double volume=(4/3)*3.14*radius*radius*radius;
+		System.out.println("volume:"+volume);
 	}
 }

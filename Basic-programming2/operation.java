@@ -1,19 +1,23 @@
 import java.util.Scanner;
-class operation;
+class operation
 {
 	public static void main(String args[])
 	{
 		Scanner input=new Scanner(System.in);
-		System.out.println("Enter first number:");
-		double number=m;
-		System.out.println("Enter second number:");
-		double number=n;
-		double addtion=m+n;
-		double substraction=m-n;
-		double multiplication=m*n;
-		double division=m/n;
-		System.out.println("Arithmetic operation:"+operation);
+		System.out.println("Enter the firstNumber:");
+		int firstNumber=input.nextInt();
+		System.out.println("Enter the secondNumber:");
+		int secondNumber=input.nextInt();
+		int addition=firstNumber+secondNumber;
+		int substraction=firstNumber-secondNumber;
+		int multiplication=firstNumber*secondNumber;
+		int division=firstNumber/secondNumber;
+		System.out.println("addition:"+addition);
+		System.out.println("substraction:"+substraction);
+		System.out.println("multiplication:"+multiplication);
+		System.out.println("division:"+division);
 	}
 }
+
 		
 		

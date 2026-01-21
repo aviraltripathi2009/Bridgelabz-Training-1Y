@@ -1,12 +1,12 @@
 import java.util.Scanner;
 class perimeter
 {
-	public static void main(String args[]);
+	public static void main(String args[])
 	{
-		System input=new Scanner(System.int);
+		Scanner input=new Scanner(System.in);
 		System.out.println("Enter the side:");
-		int side=input.nextInt;
+		int side=input.nextInt();
 		int perimeter=4*side;
-		System.out.println("perimeter of squarea:"+perimeter);
+		System.out.println("perimeter of square:"+perimeter);
 	}
 }

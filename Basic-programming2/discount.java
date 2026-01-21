@@ -5,10 +5,12 @@ class discount
 		{
 Scanner input=new Scanner(System.in);
 System.out.println("Enter fee:");
-int f=input.nextInt();
+int fee=input.nextInt();
 System.out.println("Enter discount:");
-int d=input.nextInt();
-double discount=f*d;
-System.out.println("discounted amount:"+discount);
+int discount=input.nextInt();
+double discountedAmount=fee*discount;
+double discountedPrice=fee-discountedAmount;
+System.out.println("discountedAmount:"+discountedAmount);
+System.out.println("discountedPrice:"+discountedPrice);
 		}
 	}		
