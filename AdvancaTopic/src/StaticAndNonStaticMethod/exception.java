@@ -1,0 +1,4 @@
+package StaticAndNonStaticMethod;
+
+public c
+}
